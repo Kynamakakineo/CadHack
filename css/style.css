@@ -1,0 +1,169 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Courier New', Courier, monospace;
+}
+
+body {
+    background-color: black;
+    display: flex;
+    gap: 10px;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    padding: 50px 0;
+}
+
+.login-body {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+main {
+    flex: 1; 
+    display: flex;
+}
+.container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+}
+
+form {
+    padding: 30px;
+    border-radius: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    background-color: rgba(0, 0, 0, 0.185);
+    box-shadow: 0px 0px 20px rgba(0, 255, 80, 0.3);
+    animation: brilho 10s infinite alternate;
+    width: 90%;
+    max-width: 800px;
+}
+
+h1 {
+    align-self: center;
+    padding-bottom: 20px;
+    text-align: center;
+    font-size: 32px;
+    color: rgb(0, 236, 0);
+    text-transform: uppercase;
+}
+
+.subtitulo {
+    color: #00b828;
+    border-bottom: 1px solid #00b828;
+    margin: 20px 0 15px 0;
+    width: 100%;
+    font-size: 18px;
+}
+
+.linha {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    width: 100%;
+    margin-bottom: 15px;
+}
+
+.grupoLabelInput {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    min-width: 250px;
+}
+
+label {
+    font-weight: 700;
+    font-size: 14px;
+    padding-left: 5px;
+    color: #00b828;
+    margin-bottom: 5px;
+}
+
+input, select {
+    color: #00b828;
+    background-color: black;
+    padding: 10px;
+    border: none;
+    outline: none;
+    border-bottom: 2px solid rgb(0, 204, 17);
+    width: 100%;
+}
+
+input:focus, select:focus {
+    border-bottom: 2px solid rgb(0, 97, 13);
+    background-color: rgb(0, 29, 5);
+    transition: 1s;
+}
+
+button {
+    margin-top: 30px;
+    align-self: center;
+    padding: 12px 30px;
+    cursor: pointer;
+    border: 2px solid rgb(0, 173, 23);
+    border-radius: 5px;
+    color: rgb(0, 204, 17);
+    background-color: rgb(0, 0, 0);
+    font-weight: bold;
+    text-transform: uppercase;
+    transition: 0.5s;
+}
+
+button:hover {
+    background-color: rgb(0, 73, 23);
+    color: white;
+}
+
+@keyframes brilho {
+    from { box-shadow: 0px 0px 10px rgba(0, 255, 80, 0.2); }
+    to { box-shadow: 0px 0px 40px rgba(0, 255, 80, 0.8); }
+}
+
+.rodape {
+    position: fixed;
+    bottom: 0px;
+    color: #00b828;
+    padding: 10px;
+    font-size: 12px;
+    background: black;
+    width: 100%;
+    text-align: center;
+}
+
+.perfil-usuario img {
+    width: 40px;   
+    height: 40px;  
+    border-radius: 50%; /
+}
+
+.perfil-container {
+    position: relative;
+}
+
+.perfil {
+    display: none;
+    position: absolute;
+    top: 100%;
+    right: 0;
+    margin-top: 10px;
+    background: black;
+    border: 1px solid #00ff41;
+    padding: 10px;
+}
+
+footer{
+
+    text-align: center;
+    padding: 15px;
+    background: rgb(0, 0, 0);
+    color: #00ff41;
+
+}

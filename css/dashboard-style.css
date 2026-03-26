@@ -1,0 +1,247 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Courier New', Courier, monospace;
+}
+
+body {
+    background-color: black;
+    color: #00ff41;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 80px 20px; /* Espaço para o header fixo */
+}
+
+/* Header Fixo no Topo */
+.header-padrao {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    height: 60px;
+    background: black;
+    border-bottom: 2px solid #00ff41;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 5%;
+    z-index: 1000;
+}
+
+/* Container que segura tudo */
+.main-wrapper {
+    width: 100%;
+    max-width: 1200px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+}
+
+/* Abas de Navegação */
+.abas {
+    display: flex;
+    gap: 10px;
+    width: 100%;
+    justify-content: center;
+    margin-bottom: -2px; /* Encaixa na borda do container */
+}
+
+.btn-aba, .btn-aba-selecionado {
+    padding: 10px 20px;
+    cursor: pointer;
+    background: black;
+    border: 2px solid #00b828;
+    color: #00b828;
+    border-bottom: none;
+    border-radius: 10px 10px 0 0;
+    transition: 0.3s;
+    font-weight: bold;
+}
+
+.btn-aba-selecionado {
+    color: white;
+    background: #004400;
+    border-color: #00ff41;
+    box-shadow: 0px -5px 15px rgba(0, 255, 80, 0.3);
+}
+
+/* Blocos de Conteúdo (Cadastro e Lista) */
+form, #container-lista {
+    width: 100%;
+    background: rgba(0, 15, 0, 0.9);
+    border: 2px solid #00ff41;
+    border-radius: 0 0 20px 20px;
+    padding: 30px;
+    box-shadow: 0px 0px 20px rgba(0, 255, 80, 0.2);
+}
+
+/* Ajuste da Tabela para não quebrar */
+.table-container {
+    width: 100%;
+    overflow-x: auto; /* Permite rolar pro lado em telas pequenas */
+    margin-top: 20px;
+}
+
+.tabela {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 900px; /* Garante que os dados não fiquem espremidos */
+}
+
+.tabela th, .tabela td {
+    border: 1px solid #00ff41;
+    padding: 12px;
+    text-align: left;
+    font-size: 13px;
+}
+
+.tabela thead {
+    background: #003300;
+}
+
+/* Inputs em Linha */
+.linha {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-bottom: 15px;
+}
+
+.grupoLabelInput {
+    flex: 1;
+    min-width: 200px; /* Faz o input pular linha se não couber */
+}
+
+input, select {
+    width: 100%;
+    background: black;
+    border: none;
+    border-bottom: 2px solid #00ff41;
+    color: #00ff41;
+    padding: 8px;
+    outline: none;
+}
+
+input:focus {
+    background: #001100;
+}
+
+/* Botão de Ação */
+.btn-executar {
+    background: black;
+    color: #00ff41;
+    border: 2px solid #00ff41;
+    padding: 15px 40px;
+    margin-top: 20px;
+    cursor: pointer;
+    text-transform: uppercase;
+    font-weight: bold;
+    align-self: center;
+}
+
+.btn-executar:hover {
+    background: #00ff41;
+    color: black;
+}
+
+.rodape {
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+    text-align: center;
+    padding: 10px;
+    background: black;
+    border-top: 1px solid #004400;
+    font-size: 11px;
+}
+
+/* O fundo que escurece tudo */
+.overlay-matrix {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.85); /* Escurece 85% */
+    display: flex;
+    justify-content: center; /* Centraliza horizontal */
+    align-items: center;     /* Centraliza vertical */
+    z-index: 2000;           /* Fica na frente de tudo */
+    backdrop-filter: blur(4px); /* Opcional: dá um leve desfoque no fundo */
+}
+
+/* Camada que cobre e escurece a tela toda */
+.overlay-matrix {
+    display: none; /* Começa escondido, o JS muda para flex */
+    position: fixed; /* Fixa na tela, independente do scroll */
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    background-color: rgba(0, 0, 0, 0.9); /* Fundo preto 90% transparente */
+    z-index: 9999; /* Garante que fique na frente de tudo */
+    
+    /* Centraliza o conteúdo (o modal) no meio exato da tela */
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+/* A caixa da mensagem (Modal) */
+.modal-matrix {
+    background: black;
+    border: 2px solid #00ff41;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 0 20px #00ff41;
+    text-align: center;
+    max-width: 500px;
+    width: 80%;
+}
+
+.modal-matrix p {
+    color: #00ff41;
+    font-size: 1.2rem;
+    margin-bottom: 20px;
+    text-transform: uppercase;
+}
+
+
+.tabelanova{
+
+    width: 100px;
+    padding: 10px;
+    border-collapse: collapse;
+
+}
+
+.tabelanova thead{
+
+    background-color: #001100;
+    color: #00b828;
+    text-transform: uppercase;
+    text-align: left;
+    letter-spacing: 0.5;
+    margin: 2px;
+}
+
+.tabelanova thead th{
+
+    font-size: 13px;
+    padding: 10px;
+
+}
+
+#container-cadastro > .grupoLabelInput {
+    width: 100%;
+    margin-bottom: 15px;
+}
+
+
+label {
+    margin-bottom: 5px;
+    display: block;
+}
