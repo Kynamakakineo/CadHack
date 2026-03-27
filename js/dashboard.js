@@ -100,7 +100,7 @@ function cadastrarAtleta(event) {
     localStorage.setItem("atletas", JSON.stringify(atletas));
 
     // ... final da função cadastrarAtleta ...
-setElementText("mensagem", "DADOS DE " + nome.toUpperCase() + " SINCRONIZADOS COM A MATRIX!");
+setElementText("mensagem", "DADOS DE " + nome.toUpperCase() + " SINCRONIZADOS!");
 setElementDisplay("overlay", "flex");
     resetFormCadastroAtleta();
 }

@@ -11,10 +11,13 @@
     <script src="js/dashboard.js"></script>
 </head>
 
-<body id="body">
-
 <header class="header-padrao">
     <h1>Cadastro de Atletas</h1>
+
+    <nav id="abas" class="abas">
+        <button id="btn-cadastrar" class="btn-aba" onclick="onCadastrarClick()">Cadastrar</button>
+        <button id="btn-listar" class="btn-aba" onclick="onListarClick()">Listar</button>
+    </nav>
 
     <div class="perfil-container">
         <button onclick="abrirPerfil()" class="perfil-usuario">
@@ -28,11 +31,6 @@
         </div>
     </div>
 </header>
-
-    <nav id="abas" class="abas">
-        <button id="btn-cadastrar" class="btn-aba" onclick="onCadastrarClick()">Cadastrar</button>
-        <button id="btn-listar" class="btn-aba" onclick="onListarClick()">Listar</button>
-    </nav>
 
     <div id="container-lista" class="container">
         <h1 class="subtitulo">Atletas Cadastrados</h1>
