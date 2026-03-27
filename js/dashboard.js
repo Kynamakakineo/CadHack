@@ -101,7 +101,7 @@ function cadastrarAtleta(event) {
 
     // ... final da função cadastrarAtleta ...
 setElementText("mensagem", "DADOS DE " + nome.toUpperCase() + " SINCRONIZADOS COM A MATRIX!");
-setElementDisplay("overlay", "flex"); // Importante usar FLEX para centralizar
+setElementDisplay("overlay", "flex");
     resetFormCadastroAtleta();
 }
 
